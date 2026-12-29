@@ -1,9 +1,9 @@
 cask "kubeui" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.10.0"
-  sha256 arm:   "dcced7572ea7c11e9dd436339e51dfc56659e1d6362bdee2cbc389f812af4a36",
-         intel: "6537b99fdb02870a742d3565ce11d8357c8486441313c632dbe77f94c63f2546"
+  version "1.11.0"
+  sha256 arm:   "d7c6190d74838f31ddf14fa0c922069adc9a212014708743fd65344782809bab",
+         intel: "2a08ab90e12aaa274f361e23dfc15f9ad7b56095e1be07d9be06e44e2376575a"
 
   url "https://github.com/IvanJosipovic/KubeUI/releases/download/v#{version}/KubeUI-osx-#{arch}-Portable.zip"
   name "KubeUI"
